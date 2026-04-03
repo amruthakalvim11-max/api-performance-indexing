@@ -11,3 +11,5 @@ mongoose.connect(MONGO_URI)
   .catch((err) => {
     console.error("Connection Error:", err);
   });
+// Add this comment
+// Added email indexing for performance optimization
